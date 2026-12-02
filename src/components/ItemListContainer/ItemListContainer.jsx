@@ -9,18 +9,6 @@ export const ItemListContainer = () => {
   const [carga, setCarga] = useState(true);
 
   useEffect(() => {
-    /*
-    fetch("/data/productos.json").then((res) => {
-        if (!res.ok) {
-          throw new Error("No se pueden cargar los productos");
-        }
-
-        return res.json();
-      })
-      .then((data) => setProductos(data))
-      .catch((error) => setErrores(error.message))
-      .finally(() => setCarga(false));
-    */
     const productosFirestore = collection(db, "Productos")
     getDocs(productosFirestore).then((resp) =>{
       setProductos(resp.docs.map(doc => {

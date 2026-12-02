@@ -34,7 +34,7 @@ export const AuthProvider = ({ children }) => {
         const unsubscribe = onAuthStateChanged(auth, async (currentUser) => {
         if (currentUser) {
             try{
-                const userDocRef = doc(db, "usuarios", currentUser.uid);
+                const userDocRef = doc(db, "Usuarios", currentUser.uid);
                 const userDocSnap = await getDoc(userDocRef);
                 const esAdmin = userDocSnap.exists() && userDocSnap.data().rol === "admin";
                 setUser({ ...currentUser, rol: esAdmin ? "admin" : "user" });

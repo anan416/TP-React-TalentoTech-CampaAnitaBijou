@@ -14,9 +14,9 @@ export const Header = () => {
         <header>
             <h1>CampAnita Bijou</h1>
             <Link to="/"><img className="icono" src={logo} alt="Logo"/></Link>
-        <ul>{user ? (<>{user.rol === "admin" && (<li><Link to="/alta">Gestión</Link></li>)}
-            <li className="letras">¡Hola, {user.email}! - </li>
-            <li className="linkLogin letras" onClick={logout}> - Cerrar sesión</li>
+            <li className="letras">¡Hola, {user.email}! </li>
+            <ul>{user ? (<>{user.rol === "admin" && (<li className="linkLogin"><Link to="/altaProductos">Alta productos</Link></li>)}
+            <li className="linkLogin letras" onClick={logout}> Cerrar sesión</li>
             </>
         ) : (
           <li className="linkLogin"> 

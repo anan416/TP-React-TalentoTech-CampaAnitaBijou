@@ -10,8 +10,13 @@ header{
     color: white;
 }
 
-header #carrito{
-    margin:auto;
+header .icono {
+    width: 3rem;
+    height: auto;
+}
+
+#carrito{
+    margin: 10px;
 }
 
 #carrito a{
@@ -34,4 +39,13 @@ header i{
 }
 .linkLogin{
     cursor: pointer;
+}
+
+li{
+    margin: 10px;
+    list-style: none;
+}
+
+ul{
+    margin-left: auto;
 }

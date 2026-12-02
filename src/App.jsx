@@ -8,19 +8,26 @@ import {Inicio} from "./components/Inicio/inicio";
 import {Form} from "./components/Form/Form";
 import {VistaCarrito} from "./components/Carrito/VistaCarrito";
 import {Login} from "./components/Login/Login";
+import {PublicLayout} from "./components/Layout/PublicLayout";
+import {AdminLayout} from "./components/Layout/AdminLayout";
+import {Alta} from "./components/Alta/Alta";
 
 function App() {
 
   return (
     <>
-      <Header />
       <section className='letras'>
         <Routes>
-          <Route path='/' element ={<Inicio/>}/>
-          <Route path='/productos' element ={<ItemListContainer/>}/>
-          <Route path='/contactos' element ={<Form/>}/>
-          <Route path='/carrito' element ={<VistaCarrito/>}/>
-          <Route path='/login' element ={<Login/>}/>
+          <Route element={<PublicLayout/>}>
+            <Route path='/' element ={<Inicio/>}/>
+            <Route path='/productos' element ={<ItemListContainer/>}/>
+            <Route path='/contactos' element ={<Form/>}/>
+            <Route path='/carrito' element ={<VistaCarrito/>}/>
+            <Route path='/login' element ={<Login/>}/>
+          </Route>
+          <Route element={<AdminLayout />}>
+            <Route path="/altaProductos" element={<Alta/>} />
+          </Route>
         </Routes>
       </section>
       <Footer />
