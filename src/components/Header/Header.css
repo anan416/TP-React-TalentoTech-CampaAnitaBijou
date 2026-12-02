@@ -27,3 +27,11 @@ h1{
 header i{
     margin-left: auto;
 }
+
+.linkLogin a{
+    color: white;
+    
+}
+.linkLogin{
+    cursor: pointer;
+}

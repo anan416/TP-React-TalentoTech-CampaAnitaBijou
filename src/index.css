@@ -8,7 +8,6 @@
 
 body{
     margin: 0;
-
 }
 
 #root{
@@ -51,6 +50,10 @@ input, textarea{
     font-family: "Viaoda Libre", serif; 
 }
 
+h2{
+    color: rgba(193, 13, 238);  
+}
+
 img{
     width: 100%;
     height: auto;
@@ -78,7 +81,7 @@ button{
     cursor: pointer;
 }
 
-form{
+form, .login{
     display: flex;
     flex-direction: column;
     gap: 15px;

@@ -7,6 +7,7 @@ import {Route, Routes} from "react-router-dom";
 import {Inicio} from "./components/Inicio/inicio";
 import {Form} from "./components/Form/Form";
 import {VistaCarrito} from "./components/Carrito/VistaCarrito";
+import {Login} from "./components/Login/Login";
 
 function App() {
 
@@ -19,6 +20,7 @@ function App() {
           <Route path='/productos' element ={<ItemListContainer/>}/>
           <Route path='/contactos' element ={<Form/>}/>
           <Route path='/carrito' element ={<VistaCarrito/>}/>
+          <Route path='/login' element ={<Login/>}/>
         </Routes>
       </section>
       <Footer />
